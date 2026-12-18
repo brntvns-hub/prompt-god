@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #1a1a19);
+  --ink: light-dark(#111111, #ededea);
+  --mute: light-dark(#5a5a57, #a6a6a1);
+  --plane: light-dark(#ececea, #2a2a28);
+  --line: light-dark(#111111, #55554f);
+  --hi: #ffe600;
+  --card: light-dark(#f6f6f4, #222220);
+  --danger: light-dark(#b00020, #ff6b7a);
+  font: 16px/1.55 "Hanken Grotesk", system-ui, sans-serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); }
