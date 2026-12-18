@@ -1,0 +1,14 @@
+# Store and check out text files with Unix line endings on every machine, so shell scripts
+# such as android/gradlew keep working whatever the local Git settings are.
+* text=auto eol=lf
+
+# Windows-only scripts need Windows line endings.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Never touch binary files.
+*.jar binary
+*.png binary
+*.ico binary
+*.apk binary
