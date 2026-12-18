@@ -6,12 +6,32 @@ Where we are, and what happened each session. Claude reads it first every sessio
 
 _Updated 2026-12-18._
 
-- **Current focus:** backbone setup done on `chore/backbone-setup` (PR open). The app code is still the old API-key version.
-- **Up next, in order:** merge the setup PR, then Phase 1 (the private ideas repo, the Markdown format, `/sort`, `/grill`, `/translate`). See the brief's plan.
-- **Waiting on owner:** the setup PR merge; three open questions in the brief (icon style, "draw me a cover", board view).
-- **Open branches:** `chore/backbone-setup`.
+- **Current focus:** Phase 1, the brain. In the private `brntvns-hub/pg-ideas` repo, `/sort` is merged and tested; `/grill` and `/translate` are merged but untested. The app code here is still the old API-key version.
+- **Up next, in order:** run the chain once on a real idea (`/grill asteroid-field-flight`, then `/translate asteroid-field-flight`) to finish Phase 1, then release 0.1.0, then Phase 2 (the app).
+- **Waiting on owner:** running that test; three open questions in the brief (icon style, "draw me a cover", board view).
+- **Open branches:** this update only. `pg-ideas` PR 6 (`/project` and projects context) is open and deliberately unmerged until the app is complete; see the brief's parked list.
 
 ## Session log
+
+### 2026-12-18 · Phase 1: the brain (in progress)
+
+**Done**
+- Merged the backbone setup PR (`prompt-god` PR 1).
+- Created the private ideas repo `brntvns-hub/pg-ideas` with the layout and idea file format, and merged its `/sort`, `/grill` and `/translate` commands.
+- Tested `/sort` on real thoughts; it filed them correctly and left an unclear one in the inbox. The owner's first ideas (`asteroid-field-flight`, `magic-world`) are merged.
+- Built a `/project` command and `projects/` folder (`pg-ideas` PR 6), left unmerged on purpose.
+
+**Decided**
+- The ideas repo is named `pg-ideas`, with no sample ideas.
+- Projects are added one at a time, by the owner's choice, and only after the app is complete. See the brief's parked list.
+
+**Learned**
+- *Slash command.* A saved prompt in `.claude/commands/` that you run by typing `/name`; the repo's `/sort`, `/grill` and `/translate` are these.
+- *Frontmatter.* The settings block at the top of an idea file, between `---` lines.
+
+**Loose ends**
+- `/grill` and `/translate` have not been run yet.
+- Release 0.1.0 waits for that test.
 
 ### 2026-12-18 · Backbone setup
 

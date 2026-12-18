@@ -64,6 +64,7 @@ Each phase is a minor version (Phase 1 = 0.1.0).
 
 Parked ideas (not scheduled):
 - A board view for the computer, and a free "draw me a cover" command. Both are open questions 2 and 3 below.
+- **Proposed:** project context for `/sort`: a `projects/` folder in the ideas repo and a `/project` command that adds one project at a time, so shorthand like "m adds jobs" can be understood. The owner wants to add projects only after Prompt God is complete. It is built and left unmerged in `brntvns-hub/pg-ideas` PR 6. **Leaning:** instead of answering questions, the owner points `/project` at a project that is already on their computer, and it reads that project's own files (such as its CLAUDE.md, brief, PROGRESS.md and README) to fill in the project file, so `/sort` stays in touch with ongoing projects. The details are open question 4 below.
 
 ## 5. Open questions
 
@@ -72,3 +73,4 @@ Each with who answers it. When answered, it becomes a Decided line above and lea
 1. Which icon style and set for the poster icons? (answers: owner)
 2. Should the "draw me a cover" command be built, and when? (answers: owner)
 3. Should the computer get a board view, one column per stage? (answers: owner)
+4. How should projects stay in sync with the owner's ongoing projects: read each project's files once when it is added, or re-read them each time `/sort` runs? Which files count (CLAUDE.md, brief, PROGRESS.md, README)? Local folder or GitHub repo? (answers: owner)
