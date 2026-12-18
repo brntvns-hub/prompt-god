@@ -1,3 +1,5 @@
+Archived 2026-12-18: replaced by prompt-god-brief.md.
+
 # Prompt God: plan from the 2026-12-17 grill session
 
 The one-liner: turn sloppy prompting into "God prompting". You dump raw ideas in, shape them with Claude, and leave with a senior-developer kickoff prompt.
